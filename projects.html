@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects · Mayo Anne Marie</title>
+<meta name="description" content="Mobile apps and systems built by Mayo Anne Marie, including TUGO, TUGOPRO and EcoMatin, plus secure fintech work for banking and lending products.">
+<meta name="theme-color" content="#080d1c">
+<meta name="claude:search" content="Projects of a mobile developer and MSc cybersecurity student: published apps TUGO, TUGOPRO and EcoMatin, plus secure banking, lending, subscription and ordering apps built for employers and clients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>
+document.documentElement.classList.add('js');
+try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
+/* failsafe: if the main script never runs, show everything */
+setTimeout(function(){if(!window.__ok)document.documentElement.classList.add('reveal-all')},3500);
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="index.html"><img class="brand-photo" src="assets/img/anne-mayo-sm.webp" alt="" width="34" height="34">MAYO ANNE MARIE</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="btn small cv" href="assets/cv/Mayo_Anne_Marie_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+  </div>
+</header>
+<main id="main">
+
+<section class="stage page-hero">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div><div class="grid-bg" aria-hidden="true"></div>
+  <div class="container">
+    <span class="eyebrow fade-up" style="--i:0">Portfolio</span>
+    <h1 class="fade-up" style="--i:1">Projects</h1>
+    <p class="lede fade-up" style="--i:2">Production mobile products across mobility, media and fintech, with a consistent focus on secure authentication, reliable payments and maintainable delivery.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2 class="reveal" style="font-size:1.6rem;margin-bottom:28px">Published apps</h2>
+    <div class="cards three">
+      <a class="pcard spot reveal" href="tugo.html">
+        <div class="pmedia tugo">
+          <img class="ico" src="assets/img/tugo-icon.webp" alt="" width="56" height="56">
+          <img class="s s1" src="assets/img/tugo-home.webp" alt="">
+          <img class="s s2" src="assets/img/tugo-reservation.webp" alt="">
+        </div>
+        <div class="pbody"><span class="pmeta">Umoja-DS · Live on iOS and Android</span><h3>TUGO</h3>
+          <p>A mobility platform for urban transport, intercity bus tickets, carpooling and vehicle rental in Cameroon, with end-to-end booking and online payment.</p>
+          <div class="tags"><span>Mobility</span><span>Bookings</span><span>Online payment</span></div><span class="go">View project <i>→</i></span></div>
+      </a>
+      <a class="pcard spot reveal" style="--d:1" href="tugopro.html">
+        <div class="pmedia pro">
+          <img class="ico" src="assets/img/tugopro-icon.webp" alt="" width="56" height="56">
+          <img class="s s1" src="assets/img/tugopro-add-vehicle.webp" alt="">
+          <img class="s s2" src="assets/img/tugopro-fleet.webp" alt="">
+        </div>
+        <div class="pbody"><span class="pmeta">Umoja-DS · Live on iOS and Android</span><h3>TUGOPRO</h3>
+          <p>The companion app for drivers, vehicle owners and carriers, covering fleet management, document verification, bookings and customer messaging.</p>
+          <div class="tags"><span>Fleet</span><span>Document verification</span><span>Messaging</span></div><span class="go">View project <i>→</i></span></div>
+      </a>
+      <a class="pcard spot reveal" style="--d:2" href="ecomatin.html">
+        <div class="pmedia eco">
+          <img class="ico" src="assets/img/ecomatin-icon.webp" alt="" width="56" height="56">
+          <img class="s s1" src="assets/img/ecomatin-home.webp" alt="">
+          <img class="s s2" src="assets/img/ecomatin-magazines.webp" alt="">
+        </div>
+        <div class="pbody"><span class="pmeta">Umoja-DS · Live on iOS and Android</span><h3>EcoMatin</h3>
+          <p>A digital publication for economic and financial news in the CEMAC zone, with magazines, personalised topics, push alerts and a subscription paywall.</p>
+          <div class="tags"><span>News</span><span>Subscriptions</span><span>Push alerts</span></div><span class="go">View project <i>→</i></span></div>
+      </a>
+    </div>
+
+    <h2 class="reveal" style="font-size:1.6rem;margin:72px 0 12px">Secure fintech and employer work</h2>
+    <p class="reveal" style="color:var(--muted);max-width:42em;margin-bottom:28px">Applications built for employers and clients. Source code and screens are confidential, so these entries describe the engineering rather than show the product.</p>
+    <div class="cards three">
+      <div class="pcard spot reveal" style="--d:0">
+        <div class="pmedia plain"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="10" width="18" height="10" rx="2"/><path d="M3 10l9-6 9 6M8 14v2M12 14v2M16 14v2"/></svg></div>
+        <div class="pbody"><span class="pmeta">Flux · Dec 2023 – Apr 2024</span><h3>Mobile banking app</h3><p>Hardened the authentication layer with biometric login, JWT sessions that expire after 15 minutes, and a PIN pad that randomises digit positions to resist shoulder-surfing. Reduced APK size by 25%.</p>
+        <div class="tags"><span>Biometrics</span><span>JWT</span><span>ProGuard</span></div></div>
+      </div>
+      <div class="pcard spot reveal" style="--d:1">
+        <div class="pmedia plain"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></svg></div>
+        <div class="pbody"><span class="pmeta">Digitalis S.A · 2022 – 2024</span><h3>Loan and savings platform</h3><p>Implemented secure session and transaction handling, WebSocket notifications for loan approvals and payment reminders, and Firebase push notifications for users outside the app.</p>
+        <div class="tags"><span>WebSockets</span><span>FCM</span><span>Transactions</span></div></div>
+      </div>
+      <div class="pcard spot reveal" style="--d:2">
+        <div class="pmedia plain"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+        <div class="pbody"><span class="pmeta">Umoja-DS · Oct 2024 – Aug 2026</span><h3>Paywall and subscriptions</h3><p>A dynamic paywall with user-based access control for premium content, backed by recurring subscription payments through Flutterwave and Stripe.</p>
+        <div class="tags"><span>Access control</span><span>Flutterwave</span><span>Stripe</span></div></div>
+      </div>
+      <div class="pcard spot reveal" style="--d:0">
+        <div class="pmedia plain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></div>
+        <div class="pbody"><span class="pmeta">Digitalis S.A</span><h3>On-demand ordering app</h3><p>A consumer ordering app optimised for responsiveness through lazy loading, with a recommendation feature that surfaces relevant items.</p>
+        <div class="tags"><span>Lazy loading</span><span>Recommendations</span></div></div>
+      </div>
+      <div class="pcard spot reveal" style="--d:1">
+        <div class="pmedia plain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6l8-3Z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div class="pbody"><span class="pmeta">Umoja-DS · Delivery pipeline</span><h3>CI/CD and regression testing</h3><p>GitLab pipelines that build and test the apps automatically, with regression suites running on real devices through Firebase Test Lab and Appium.</p>
+        <div class="tags"><span>GitLab CI/CD</span><span>Appium</span><span>Firebase Test Lab</span></div></div>
+      </div>
+    </div>
+
+    <div class="xp-note reveal" style="margin-top:56px;padding:22px 26px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--muted)">
+      <b style="color:var(--ink)">What comes next.</b> From 25 December 2026 I am a Cyber Security Intern at Zaalima Development, and I will add security work here as it can be shared. See the <a href="experience.html" style="color:var(--accent);font-weight:600">Experience</a> page for details.
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container foot">
+    <div>© 2026 Mayo Anne Marie</div>
+    <div><a href="mailto:mayoanne35@gmail.com">mayoanne35@gmail.com</a> · <a href="assets/cv/Mayo_Anne_Marie_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a> · <a href="https://www.linkedin.com/in/anne-mayo-4a6a39213" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/annemayo" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

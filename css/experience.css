@@ -1,0 +1,9 @@
+/* Extra styles for the Experience page. Save as css/experience.css and link it after css/style.css. */
+.xp-row .status{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:5px 11px;border-radius:999px;
+  font:500 .72rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--accent-soft);color:var(--accent)}
+.xp-row .status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent-2)}
+.xp-row.upcoming::before{background:var(--accent);box-shadow:0 0 0 5px var(--bg),0 0 0 8px color-mix(in srgb,var(--accent) 22%,transparent)}
+.xp-row .loc{color:var(--muted);font-size:.9rem;margin:-8px 0 14px}
+.xp-row h4{font:600 .78rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 10px}
+.xp-note{margin-top:56px;padding:22px 26px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--muted);font-size:.96rem}
+.xp-note b{color:var(--ink)}

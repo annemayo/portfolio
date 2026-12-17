@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex"><title>Project template · Mayo Anne Marie</title>
+<meta name="description" content="Template page for a new project.">
+<meta name="theme-color" content="#080d1c">
+<meta name="claude:search" content="Animated portfolio website of a mobile developer and MSc cybersecurity student. A dark hero with moving gradients and phone mockups, then about, projects, experience, skills and contact, plus case pages for the TUGO, TUGOPRO and EcoMatin apps. Light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>
+document.documentElement.classList.add('js');
+try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
+/* failsafe: if the main script never runs, show everything */
+setTimeout(function(){if(!window.__ok)document.documentElement.classList.add('reveal-all')},3500);
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- <div class="progress" id="progress" aria-hidden="true"></div> -->
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="index.html"><img class="brand-photo" src="assets/img/anne-mayo-sm.webp" alt="" width="34" height="34">MAYO ANNE MARIE</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <!-- <button class="icon-btn" id="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button> -->
+    <a class="btn small cv" href="assets/cv/Mayo_Anne_Marie_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+  </div>
+</header>
+<main id="main">
+
+<!-- HOW TO USE: copy this file, rename it (for example my-project.html), replace every [BRACKETED] text,
+     then add a card for it in projects.html and index.html. Delete sections you do not need. -->
+<section class="stage page-hero">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div><div class="grid-bg" aria-hidden="true"></div>
+  <div class="container">
+    <p class="crumbs"><a href="projects.html">Projects</a> / [PROJECT NAME]</p>
+    <span class="eyebrow">[CATEGORY] · Case page</span>
+    <h1>[PROJECT NAME]</h1>
+    <p class="lede">[One sentence that says what the project is and who it is for.]</p>
+    <div class="btns" style="margin-top:30px">
+      <a class="btn" href="[LIVE OR STORE LINK]" target="_blank" rel="noopener">View live <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn ghost" href="[GITHUB LINK]" target="_blank" rel="noopener">Source code</a>
+    </div>
+    <div class="meta">
+      <div><span>Role</span><b>[Your role]</b></div>
+      <div><span>Company</span><b>[Company or personal]</b></div>
+      <div><span>Stack</span><b>[Flutter, Kotlin, ...]</b></div>
+      <div><span>Status</span><b>[Live, in progress]</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two">
+    <div><span class="eyebrow reveal">Overview</span><h2 class="reveal" style="--d:1">[A short headline about the problem.]</h2></div>
+    <div class="prose">
+      <p class="reveal">[What problem did this solve, and for whom?]</p>
+      <p class="reveal">[What did you build, and what was your part?]</p>
+      <p class="reveal">[What was the result? Add numbers if you have them.]</p>
+    </div>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="container">
+    <div class="sec-head"><div><span class="eyebrow reveal">Highlights</span><h2 class="reveal" style="--d:1">Features</h2></div></div>
+    <div class="feat">
+      <div class="box spot reveal"><h3>[Feature one]</h3><p>[One or two sentences.]</p></div>
+      <div class="box spot reveal" style="--d:1"><h3>[Feature two]</h3><p>[One or two sentences.]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><div><span class="eyebrow reveal">Screens</span><h2 class="reveal" style="--d:1">In the app</h2></div></div>
+    <div class="gallery shots reveal" tabindex="0" aria-label="Project screens">
+      <figure><img src="assets/img/[screenshot-1].webp" alt="[Describe the screen]"><figcaption>[Caption]</figcaption></figure>
+      <figure><img src="assets/img/[screenshot-2].webp" alt="[Describe the screen]"><figcaption>[Caption]</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container foot">
+    <div>© 2026 Mayo Anne Marie</div>
+    <div><a href="mailto:mayoanne35@gmail.com">mayoanne35@gmail.com</a> · <a href="assets/cv/Mayo_Anne_Marie_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a> · <a href="https://www.linkedin.com/in/anne-mayo-4a6a39213" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/annemayo" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
